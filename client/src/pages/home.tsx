@@ -1,3 +1,4 @@
+import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
 import FeaturedCollections from "@/components/FeaturedCollections";
 import CraftsmanshipSection from "@/components/CraftsmanshipSection";
@@ -10,6 +11,7 @@ import Footer from "@/components/Footer";
 export default function Home() {
   return (
     <div className="min-h-screen bg-background">
+      <Header />
       <HeroSection />
       <FeaturedCollections />
       <CraftsmanshipSection />
